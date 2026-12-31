@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy policy · Sponsor Signal</title>
-  <meta name="description" content="Sponsor Signal reads job pages only on your device to show its sponsor badge. Nothing is sent to us or anyone else.">
+  <meta name="description" content="Sponsor Signal reads job pages, and job emails in Gmail if you turn that on, only on your device to show its sponsor badge. Nothing is sent to us or anyone else.">
   <link rel="icon" href="../icon.png">
   <link rel="stylesheet" href="../style.css">
 </head>
@@ -13,7 +13,7 @@
   <header><img src="../icon.png" alt=""><a href="../">Sponsor Signal</a></header>
 
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated: 18 November 2026</p>
+  <p class="muted">Last updated: 31 December 2026</p>
 
   <div class="card"><strong>Sponsor Signal reads job pages to show its sponsor badge. Everything
     happens on your device:</strong> nothing about you or the pages you view is sent to us or to
@@ -25,6 +25,13 @@
     employer name, advertised salary and job description. It does not read your profile,
     messages, form entries or browsing history.</p>
 
+  <h2>Gmail (only if you turn it on)</h2>
+  <p>If you turn on the Gmail switch in the popup, the extension looks for LinkedIn and Indeed job
+    listings in the emails you open in Gmail. From each listing it reads only the employer name,
+    job title and job link, to show a licence chip next to the job. It does not store or send any
+    email content, and does not collect your other emails, your contacts or your account
+    details.</p>
+
   <h2>How it uses it</h2>
   <p>Only to show the badge: it looks up the employer in the Home Office register, checks the
     salary against the Skilled Worker thresholds, and scans the description for wording about
@@ -33,8 +40,9 @@
   <h2>What it keeps</h2>
   <p>Job page content is not saved. Recent employer lookups are kept in memory to avoid repeating
     them, and are cleared when the browser closes. The extension also stores a copy of the public
-    sponsor register in your browser's local storage (IndexedDB) so lookups work offline.
-    Uninstalling the extension deletes it.</p>
+    sponsor register in your browser's local storage (IndexedDB) so lookups work offline,
+    and remembers whether you turned on the Gmail and "all sites" switches. Uninstalling the
+    extension deletes both.</p>
 
   <h2>What it sends</h2>
   <p>Nothing about you or the pages you view. Once a day the extension downloads the public
